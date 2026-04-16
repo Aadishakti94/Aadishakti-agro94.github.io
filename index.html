@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aadishakti Agro Chemical & Fertilizers | Aurangabad</title>
+  <meta name="description" content="Aadishakti Agro Chemical & Fertilizers - Leading supplier of agricultural inputs, fertilizers and crop solutions in Aurangabad, Maharashtra.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════ -->
+<header id="navbar">
+  <div class="brand">
+    <img src="images/logo.jpg" alt="Aadishakti Logo">
+    <div class="brand-text">
+      <span>Aadishakti</span>
+      <span>Agro Chemical &amp; Fertilizers</span>
+    </div>
+  </div>
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#nutrients">Nutrients</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#vision">Vision</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions" id="navActions">
+    <!-- Rendered by JS -->
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ════════════════════════════════════════
+     HOME / HERO
+════════════════════════════════════════ -->
+<section id="home">
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fas fa-seedling"></i> Make in India &bull; Est. 2022</div>
+    <img src="images/logo.jpg" alt="Aadishakti Logo" class="hero-logo">
+    <h1>Aadishakti<br><span>Agro Chemical &amp; Fertilizers</span></h1>
+    <p class="hero-tagline">
+      "Deliver good quality by keeping consistent performance with ethical business.
+      Educating farmers to achieve superior results in competitive market."
+    </p>
+    <div class="hero-stats">
+      <div class="stat-item"><span class="num">8+</span><span class="lbl">Products</span></div>
+      <div class="stat-item"><span class="num">100%</span><span class="lbl">Water Soluble</span></div>
+      <div class="stat-item"><span class="num">2</span><span class="lbl">Decades Experience</span></div>
+      <div class="stat-item"><span class="num">∞</span><span class="lbl">Farmer Support</span></div>
+    </div>
+    <div class="hero-cta">
+      <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+        <i class="fas fa-shopping-basket"></i> Shop Products
+      </button>
+      <button class="btn-outline" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+        <i class="fas fa-info-circle"></i> Learn More
+      </button>
+    </div>
+  </div>
+  <div class="hero-scroll"><i class="fas fa-chevron-down"></i><span>Scroll</span></div>
+</section>
+
+<!-- ════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section id="about" class="section section-alt">
+  <div class="section-header reveal">
+    <span class="section-tag">About Us</span>
+    <h2>Who We Are</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-image-wrap reveal">
+      <img src="images/brochures.jpg" alt="About Aadishakti">
+      <div class="about-badge-float">
+        <span class="big">2+</span>
+        <span class="sm">Decades of<br>Expertise</span>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <span class="section-tag">Aadishakti Foundation</span>
+      <h2>Your Trusted Agro Partner</h2>
+      <p>Addishakti Agro Chemicals &amp; Fertilizers is an organization involved in manufacturing and marketing of agriculture commodities and agro inputs with related solutions. Working in India since many years with full potential and driven by most standard quality and formulations of products.</p>
+      <p>Our foundation is laid on sound and extensive professional experience and know-how in business development, sales, marketing, and manufacturing with complete technical knowledge. Our young team has experience of nearly two decades in agri business like trading, production, seed marketing, agrochemical marketing, rural marketing, and plot visiting.</p>
+      <div class="about-highlights">
+        <div class="highlight-item"><i class="fas fa-check-circle"></i><span>Conducting Training Programs</span></div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i><span>Agro Technologies at Farm</span></div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i><span>Innovative Formulations</span></div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i><span>Forecast Based Schedules</span></div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i><span>Sustainable Development</span></div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i><span>Farmer Awards Program</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     PRODUCTS
+════════════════════════════════════════ -->
+<section id="products" class="section">
+  <div class="section-header reveal">
+    <span class="section-tag">Our Products</span>
+    <h2>PARAS Water Soluble Fertilizers</h2>
+    <p>100% water soluble fertilizers for fertigation and drenching. Specially formulated for maximum crop yield and quality.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="products-toolbar">
+    <div class="search-bar">
+      <input type="text" id="productSearch" placeholder="Search products..." oninput="searchProducts()">
+      <button onclick="searchProducts()"><i class="fas fa-search"></i></button>
+    </div>
+    <div style="font-size:0.85rem;color:var(--text-light)"><i class="fas fa-info-circle"></i> Login to add items to cart</div>
+  </div>
+  <div class="products-grid" id="productsGrid">
+    <!-- Rendered by JS -->
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     NUTRIENTS
+════════════════════════════════════════ -->
+<section id="nutrients" class="section section-alt">
+  <div class="section-header reveal">
+    <span class="section-tag">Plant Health Guide</span>
+    <h2>Nutrient Deficiency in Plants</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="nutrients-content">
+    <p class="nutrients-intro reveal">
+      Identify plant nutrient deficiencies by visual symptoms on leaves. Early detection leads to timely correction and healthy crop yield.
+    </p>
+    <img src="images/nutrients.jpg" alt="Deficiency Chart of Micronutrients" class="reveal">
+    <div style="margin-top:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;max-width:900px;margin-left:auto;margin-right:auto">
+      <div class="highlight-item reveal" style="background:white">
+        <i class="fas fa-flask" style="color:#e65100"></i>
+        <span><strong>Dilution Rate:</strong> 2-5 kg/Acre in Fertigation (as per crop stage)</span>
+      </div>
+      <div class="highlight-item reveal" style="background:white">
+        <i class="fas fa-tint" style="color:#1976d2"></i>
+        <span><strong>Drenching:</strong> 3-5 gm/Ltr. in water for soil application</span>
+      </div>
+      <div class="highlight-item reveal" style="background:white">
+        <i class="fas fa-check-double" style="color:var(--accent)"></i>
+        <span><strong>Compatible</strong> with Pesticides, Fungicides &amp; Fertilizers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     GALLERY
+════════════════════════════════════════ -->
+<section id="gallery" class="section">
+  <div class="section-header reveal">
+    <span class="section-tag">Gallery</span>
+    <h2>Company Events &amp; Activities</h2>
+    <p>Photos from our farmer training programs, events, seminars and field visits.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="gallery-grid" id="galleryGrid">
+    <!-- Rendered by JS -->
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     VISION
+════════════════════════════════════════ -->
+<section id="vision" class="section section-dark">
+  <div class="section-header reveal">
+    <span class="section-tag">Our Foundation</span>
+    <h2>Vision, Mission &amp; Core Values</h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="vision-statement-box reveal">
+    <p>"Deliver good quality by keeping consistent performance with ethical business implementations of perfect syllabus for educating farmers to achieve superior results in competitive market."</p>
+  </div>
+
+  <div class="vision-cards">
+    <div class="vision-card reveal">
+      <div class="icon"><i class="fas fa-bullseye"></i></div>
+      <h3>Mission Statement</h3>
+      <ul>
+        <li>Build sustainable value through safe, clean &amp; green environment</li>
+        <li>Quality oriented results to meet rising expectations</li>
+        <li>Leading supplier of agriculture inputs through innovations</li>
+        <li>Provide international standards in agriculture solutions</li>
+        <li>Improve productivity and profitability of yield</li>
+        <li>Strengthen company position across the market</li>
+        <li>Provide outstanding services with dedication</li>
+      </ul>
+    </div>
+    <div class="vision-card reveal">
+      <div class="icon"><i class="fas fa-hands-helping"></i></div>
+      <h3>Corporate Social Responsibility</h3>
+      <ul>
+        <li>Technical solutions to farmers</li>
+        <li>Free seminars to farmers</li>
+        <li>Creating and converting agri jobs</li>
+        <li>Insure dealer's health</li>
+        <li>Communication &amp; weather forecasting</li>
+        <li>Expert advice on crop management</li>
+        <li>Scheduling of dosages and sprays</li>
+        <li>Post harvesting sales aid</li>
+      </ul>
+    </div>
+    <div class="vision-card reveal">
+      <div class="icon"><i class="fas fa-gem"></i></div>
+      <h3>Business Core Values</h3>
+      <ul>
+        <li>Green Environment</li>
+        <li>Ethical and transparent business</li>
+        <li>Innovation in production for better quality</li>
+        <li>Finding desires, needs of farmers</li>
+        <li>Training &amp; development programs</li>
+        <li>Deep knowledge possession</li>
+        <li>Farmer oriented planning &amp; development</li>
+        <li>Prompt transportation for timely delivery</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     TEAM
+════════════════════════════════════════ -->
+<section id="team" class="section section-alt">
+  <div class="section-header reveal">
+    <span class="section-tag">Leadership</span>
+    <h2>Meet Our Team</h2>
+    <p>Experienced professionals dedicated to empowering farmers with the best agricultural solutions.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="team-grid">
+    <div class="team-card reveal">
+      <div class="team-img-wrap">
+        <img src="images/director.jpg" alt="Ratan Dhanwai - Director">
+      </div>
+      <div class="team-body">
+        <span class="team-role">Director</span>
+        <h3>Ratan Dhanwai</h3>
+        <p>Visionary leader with extensive experience in agro-chemical industry and farmer education programs.</p>
+      </div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-img-wrap">
+        <img src="images/manager.jpg" alt="Kamlakar Dhanwai - Manager">
+      </div>
+      <div class="team-body">
+        <span class="team-role">Manager</span>
+        <h3>Kamlakar Dhanwai</h3>
+        <p>Operations manager driving excellence in product quality, field support, and customer satisfaction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     CONTACT & FEEDBACK
+════════════════════════════════════════ -->
+<section id="contact" class="section">
+  <div class="section-header reveal">
+    <span class="section-tag">Get In Touch</span>
+    <h2>Contact &amp; Feedback</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-card reveal">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div>
+          <h4>Our Address</h4>
+          <p>Gut No. 128, Near AB International School,<br>Sawangi Bypass Road, Aurangabad, Maharashtra</p>
+        </div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+        <div>
+          <h4>Customer Care</h4>
+          <p><a href="tel:9561199494" style="color:var(--primary);font-weight:700">9561199494</a></p>
+        </div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <h4>Email Address</h4>
+          <p><a href="mailto:aadishaktiagro2022@gmail.com" style="color:var(--primary)">aadishaktiagro2022@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <div>
+          <h4>WhatsApp</h4>
+          <p><a href="https://wa.me/919561199494" target="_blank" style="color:#25d366;font-weight:700">+91 9561199494</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="feedback-box reveal">
+      <h3><i class="fas fa-comment-dots" style="color:var(--accent)"></i> Send Feedback</h3>
+      <div class="feedback-form">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="fbName" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="fbSubject" placeholder="Subject of your message">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="fbMsg" rows="4" placeholder="Write your feedback or enquiry here..."></textarea>
+        </div>
+        <div class="feedback-btns">
+          <button class="btn-wa" onclick="sendWhatsApp()"><i class="fab fa-whatsapp"></i> WhatsApp</button>
+          <button class="btn-email" onclick="sendEmail()"><i class="fas fa-envelope"></i> Send Email</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+  <div class="footer-logo">
+    <img src="images/logo.jpg" alt="Aadishakti">
+    <span>Aadishakti Agro Chemical &amp; Fertilizers</span>
+  </div>
+  <p>Gut No. 128, Near AB International School, Sawangi Bypass Road, Aurangabad | Customer Care: 9561199494</p>
+  <p style="margin-top:0.5rem">© 2024 Aadishakti Agro Chemical &amp; Fertilizers. All rights reserved. | "A Healthy Crop always yields better"</p>
+</footer>
+
+
+<!-- ════════════════════════════════════════
+     AUTH MODAL (Login / Register)
+════════════════════════════════════════ -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h2><i class="fas fa-user-circle"></i> Login / Register</h2>
+      <button class="modal-close" onclick="closeAuth()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login" onclick="switchAuthTab('login')">Login</button>
+        <button class="auth-tab" data-tab="register" onclick="switchAuthTab('register')">Register</button>
+      </div>
+
+      <!-- Login Form -->
+      <form class="auth-form active" id="form-login" onsubmit="doLogin(event)">
+        <div class="form-group">
+          <label>Mobile Number / Admin Username</label>
+          <input type="text" name="loginMobile" placeholder="Enter mobile number or admin username" required>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" name="loginPassword" placeholder="Enter password" required>
+        </div>
+        <button type="submit" class="btn-success" style="width:100%"><i class="fas fa-sign-in-alt"></i> Login</button>
+        <p style="text-align:center;font-size:0.85rem;color:var(--text-light);margin-top:0.5rem">
+          Don't have an account? <a href="#" onclick="switchAuthTab('register')" style="color:var(--primary);font-weight:700">Register here</a>
+        </p>
+      </form>
+
+      <!-- Register Form -->
+      <form class="auth-form" id="form-register" onsubmit="doRegister(event)">
+        <div class="form-group">
+          <label>Full Name <span style="color:#e53935">*</span></label>
+          <input type="text" name="regName" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Mobile Number <span style="color:#e53935">*</span></label>
+            <input type="tel" name="regMobile" placeholder="10-digit mobile" required>
+          </div>
+          <div class="form-group">
+            <label>Date of Birth</label>
+            <input type="date" name="regDob">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Address</label>
+          <input type="text" name="regAddress" placeholder="House / Plot / Street address">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>District</label>
+            <input type="text" name="regDistrict" placeholder="District">
+          </div>
+          <div class="form-group">
+            <label>Taluka</label>
+            <input type="text" name="regTaluka" placeholder="Taluka">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Village</label>
+            <input type="text" name="regVillage" placeholder="Village">
+          </div>
+          <div class="form-group">
+            <label>PIN Code</label>
+            <input type="text" name="regPincode" placeholder="6-digit PIN" maxlength="6">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Password <span style="color:#e53935">*</span></label>
+            <input type="password" name="regPassword" placeholder="Create password" required>
+          </div>
+          <div class="form-group">
+            <label>Confirm Password <span style="color:#e53935">*</span></label>
+            <input type="password" name="regConfirm" placeholder="Confirm password" required>
+          </div>
+        </div>
+        <button type="submit" class="btn-success" style="width:100%"><i class="fas fa-user-plus"></i> Create Account</button>
+        <p style="text-align:center;font-size:0.85rem;color:var(--text-light);margin-top:0.5rem">
+          Already have an account? <a href="#" onclick="switchAuthTab('login')" style="color:var(--primary);font-weight:700">Login here</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════
+     CART MODAL
+════════════════════════════════════════ -->
+<div class="modal-overlay" id="cartModal">
+  <div class="modal modal-lg">
+    <div class="modal-header">
+      <h2><i class="fas fa-shopping-cart"></i> Your Cart</h2>
+      <button class="modal-close" onclick="closeCart()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="cartBody"></div>
+    <div class="modal-footer" id="cartFooter"></div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════
+     CHECKOUT / PAYMENT MODAL
+════════════════════════════════════════ -->
+<div class="modal-overlay" id="checkoutModal">
+  <div class="modal modal-lg">
+    <div class="modal-header">
+      <h2><i class="fas fa-credit-card"></i> Checkout</h2>
+      <button class="modal-close" onclick="closeCheckout()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <div id="checkoutSummary"></div>
+    </div>
+    <div class="modal-footer" style="justify-content:space-between;align-items:center">
+      <div style="font-weight:700;font-size:1.05rem;color:var(--primary-dark)">
+        Total: <span id="checkoutTotal" style="color:var(--secondary);font-size:1.2rem">₹0</span>
+      </div>
+      <div style="display:flex;gap:1rem">
+        <button class="btn-secondary" onclick="closeCheckout()">Back</button>
+        <button class="btn-success" onclick="placeOrder()"><i class="fas fa-check-circle"></i> Place Order</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════
+     PRODUCT ADD/EDIT MODAL (Admin)
+════════════════════════════════════════ -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal modal-lg">
+    <div class="modal-header">
+      <h2><i class="fas fa-box"></i> <span id="productModalTitle">Add Product</span></h2>
+      <button class="modal-close" onclick="closeProductModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <form class="modal-form" id="productForm" onsubmit="saveProduct(event)">
+        <input type="hidden" id="productId">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Product Name <span style="color:#e53935">*</span></label>
+            <input type="text" id="pName" placeholder="e.g. PARAS N:P:K 17:44:00" required>
+          </div>
+          <div class="form-group">
+            <label>NPK / Grade</label>
+            <input type="text" id="pNpk" placeholder="e.g. 17:44:00">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Category</label>
+            <select id="pCategory">
+              <option>Water Soluble</option>
+              <option>Micronutrient</option>
+              <option>Organic</option>
+              <option>Pesticide</option>
+              <option>Seeds</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Price (₹/kg) <span style="color:#e53935">*</span></label>
+            <input type="number" id="pPrice" placeholder="e.g. 850" required min="0">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Stock (kg)</label>
+            <input type="number" id="pStock" placeholder="e.g. 100" min="0" value="100">
+          </div>
+          <div class="form-group">
+            <label>Product Image (white background)</label>
+            <div class="img-upload-area" onclick="document.getElementById('pImgFile').click()">
+              <i class="fas fa-cloud-upload-alt"></i>
+              <span>Click to upload image</span>
+              <input type="file" id="pImgFile" accept="image/*" onchange="previewImage('pImgFile','pImgPreview')">
+            </div>
+            <img id="pImgPreview" class="img-preview" src="">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Product Description</label>
+          <textarea id="pDesc" rows="3" placeholder="Describe the product benefits and usage..."></textarea>
+        </div>
+        <div class="modal-footer" style="padding:0;margin-top:0.5rem;justify-content:flex-end">
+          <button type="button" class="btn-secondary" onclick="closeProductModal()">Cancel</button>
+          <button type="submit" class="btn-success"><i class="fas fa-save"></i> Save Product</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════
+     ADMIN PANEL
+════════════════════════════════════════ -->
+<div id="adminPanel">
+  <!-- Sidebar -->
+  <div class="admin-sidebar">
+    <div class="admin-logo">
+      <img src="images/logo.jpg" alt="Logo">
+      <span>Admin Panel<br>Aadishakti Agro</span>
+    </div>
+    <nav class="admin-nav">
+      <div class="admin-nav-item active" data-section="dashboard">
+        <i class="fas fa-tachometer-alt"></i> Dashboard
+      </div>
+      <div class="admin-nav-item" data-section="products">
+        <i class="fas fa-box"></i> Products
+      </div>
+      <div class="admin-nav-item" data-section="orders">
+        <i class="fas fa-shopping-bag"></i> Orders
+      </div>
+      <div class="admin-nav-item" data-section="users">
+        <i class="fas fa-users"></i> Users
+      </div>
+      <div class="admin-nav-item" data-section="gallery">
+        <i class="fas fa-images"></i> Gallery
+      </div>
+      <div class="admin-nav-item" data-section="settings">
+        <i class="fas fa-cog"></i> Settings
+      </div>
+    </nav>
+    <div class="admin-logout">
+      <button onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</button>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <div class="admin-main">
+    <div class="admin-topbar">
+      <h1 id="adminTitle">Dashboard</h1>
+      <div class="admin-user">
+        <i class="fas fa-user-shield" style="color:var(--accent)"></i>
+        <span>Administrator</span>
+        <button onclick="closeAdmin()" style="background:var(--bg2);border:1px solid var(--border);color:var(--text);padding:6px 14px;border-radius:8px;font-size:0.83rem;font-weight:600;cursor:pointer">
+          <i class="fas fa-globe"></i> View Website
+        </button>
+      </div>
+    </div>
+    <div class="admin-content">
+      <div id="admin-dashboard" class="admin-section active"></div>
+      <div id="admin-products" class="admin-section"></div>
+      <div id="admin-orders" class="admin-section"></div>
+      <div id="admin-users" class="admin-section"></div>
+      <div id="admin-gallery" class="admin-section"></div>
+      <div id="admin-settings" class="admin-section"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
